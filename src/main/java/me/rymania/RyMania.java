@@ -11,7 +11,7 @@ public class RyMania extends JavaPlugin {
 
     @Override public void onEnable() {
         saveDefaultConfig();
-        Items.KEY = new NamespacedKey(this, "item");
+      Items.KEY = new NamespacedKey(this, "item");
         MapGen map = new MapGen();
         World world = new WorldCreator("rymania_island").generator(map).createWorld();
         world.setSpawnLocation(MapGen.LOBBY, MapGen.LOBBY_Y + 1, MapGen.LOBBY);
