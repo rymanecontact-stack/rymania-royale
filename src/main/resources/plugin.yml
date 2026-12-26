@@ -1,0 +1,8 @@
+name: RyManiaRoyale
+version: '1.0'
+main: me.rymania.RyMania
+api-version: '1.21.11'
+commands:
+  rm:
+    description: RyMania Royale
+    usage: /rm <start|stop|stats>
